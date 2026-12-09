@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grpo-adaptive-rollouts"
+version = "0.1.0"
+description = "Adaptive rollout allocation for TRL's GRPO trainer (experimental)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+# Pinned: we rely on TRL's experimental rollout_func hook and on its NaN-aware group statistics.
+dependencies = ["trl==1.19.0", "torch", "transformers", "datasets", "accelerate"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore"]

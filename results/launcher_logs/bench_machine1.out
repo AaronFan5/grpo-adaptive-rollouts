@@ -1,0 +1,39 @@
+Fetching the model and data once, so parallel runs do not download at the same time...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 4102.19it/s]
+Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 7473/7473 [00:00<00:00, 576579.85 examples/s]
+Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1319/1319 [00:00<00:00, 449925.75 examples/s]
+start bench_uniform_s0 19:32
+start bench_vigor_s0 19:32
+start bench_vigor_s1 19:32
+done  bench_uniform_s0 00:35 exit=0
+start bench_uniform_s1 00:35
+done  bench_vigor_s0 02:14 exit=0
+start bench_vigor_s2 02:14
+done  bench_vigor_s1 02:33 exit=0
+start bench_uniform_s2 02:33
+done  bench_uniform_s1 05:41 exit=0
+done  bench_uniform_s2 07:12 exit=0
+done  bench_vigor_s2 07:58 exit=0
+=== all runs finished: summary ===
+name bench_uniform_s0 | allocator uniform | lr 1e-05 | seed 0 | steps 150 | attempts 38400
+test accuracy: start 30.5% | end (mean of last 3 tests) 47.6% | best 48.7% at step 140
+gain +17.1 points on 1319 held-out problems
+name bench_uniform_s1 | allocator uniform | lr 1e-05 | seed 1 | steps 150 | attempts 38400
+test accuracy: start 30.5% | end (mean of last 3 tests) 47.1% | best 49.4% at step 150
+gain +16.6 points on 1319 held-out problems
+name bench_uniform_s2 | allocator uniform | lr 1e-05 | seed 2 | steps 150 | attempts 38400
+test accuracy: start 30.5% | end (mean of last 3 tests) 47.6% | best 48.0% at step 150
+gain +17.1 points on 1319 held-out problems
+name bench_vigor_s0 | allocator vigor | lr 1e-05 | seed 0 | steps 150 | attempts 38400
+test accuracy: start 30.5% | end (mean of last 3 tests) 46.9% | best 46.9% at step 140
+gain +16.4 points on 1319 held-out problems
+name bench_vigor_s1 | allocator vigor | lr 1e-05 | seed 1 | steps 150 | attempts 38400
+test accuracy: start 30.5% | end (mean of last 3 tests) 47.5% | best 48.4% at step 150
+gain +17.0 points on 1319 held-out problems
+name bench_vigor_s2 | allocator vigor | lr 1e-05 | seed 2 | steps 150 | attempts 38400
+test accuracy: start 30.5% | end (mean of last 3 tests) 48.2% | best 49.0% at step 150
+gain +17.7 points on 1319 held-out problems
+=== end ===
+powering off in 1 minute
+Shutdown scheduled for Mon 2026-11-30 07:59:49 UTC, use 'shutdown -c' to cancel.

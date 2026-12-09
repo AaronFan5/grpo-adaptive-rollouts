@@ -1,0 +1,29 @@
+Fetching the model and data once, so parallel runs do not download at the same time...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 4020.44it/s]
+Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 7473/7473 [00:00<00:00, 598225.67 examples/s]
+Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1319/1319 [00:00<00:00, 412672.46 examples/s]
+start bench_vigor_s3 19:35
+start bench_uniform_s3 19:35
+done  bench_uniform_s3 23:13 exit=0
+start bench_vigor_s4 23:13
+done  bench_vigor_s3 00:31 exit=0
+start bench_uniform_s4 00:31
+done  bench_vigor_s4 04:07 exit=0
+done  bench_uniform_s4 04:07 exit=0
+=== all runs finished: summary ===
+name bench_uniform_s3 | allocator uniform | lr 1e-05 | seed 3 | steps 150 | attempts 38400
+test accuracy: start 30.5% | end (mean of last 3 tests) 45.1% | best 46.3% at step 150
+gain +14.6 points on 1319 held-out problems
+name bench_uniform_s4 | allocator uniform | lr 1e-05 | seed 4 | steps 150 | attempts 38400
+test accuracy: start 30.5% | end (mean of last 3 tests) 45.9% | best 46.9% at step 140
+gain +15.4 points on 1319 held-out problems
+name bench_vigor_s3 | allocator vigor | lr 1e-05 | seed 3 | steps 150 | attempts 38400
+test accuracy: start 30.5% | end (mean of last 3 tests) 46.8% | best 48.4% at step 120
+gain +16.3 points on 1319 held-out problems
+name bench_vigor_s4 | allocator vigor | lr 1e-05 | seed 4 | steps 150 | attempts 38400
+test accuracy: start 30.5% | end (mean of last 3 tests) 47.0% | best 48.1% at step 140
+gain +16.5 points on 1319 held-out problems
+=== end ===
+powering off in 1 minute
+Shutdown scheduled for Mon 2026-11-30 04:08:58 UTC, use 'shutdown -c' to cancel.

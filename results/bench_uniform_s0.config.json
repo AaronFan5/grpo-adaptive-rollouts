@@ -1,0 +1,17 @@
+{
+  "name": "bench_uniform_s0",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "allocator": "uniform",
+  "lr": 1e-05,
+  "steps": 150,
+  "max_attempts": 0,
+  "prompts_per_step": 32,
+  "max_new_tokens": 256,
+  "eval_every": 10,
+  "eval_size": 1319,
+  "train_rows_at_once": 32,
+  "gen_rows_at_once": 128,
+  "seed": 0,
+  "no_guard": false,
+  "smoke": false
+}
